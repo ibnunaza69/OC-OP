@@ -1,0 +1,36 @@
+{
+  "name": "meta-ads-manager",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "00-foundation",
+    "01-manage-campaigns",
+    "02-ads-analysis",
+    "03-start-stop-ads",
+    "04-budget-control",
+    "05-kie-image-generator",
+    "06-copywriting-lab",
+    "07-rules-management",
+    "08-video-generator",
+    "09-dashboard-monitoring",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=00-foundation",
+    "build": "npm run build --workspace=00-foundation",
+    "build:all": "npm run build --workspace=00-foundation && npm run build --workspace=01-manage-campaigns && npm run build --workspace=02-ads-analysis && npm run build --workspace=03-start-stop-ads && npm run build --workspace=04-budget-control && npm run build --workspace=05-kie-image-generator && npm run build --workspace=06-copywriting-lab && npm run build --workspace=07-rules-management && npm run build --workspace=08-video-generator && npm run build --workspace=09-dashboard-monitoring",
+    "start": "npm run start --workspace=00-foundation",
+    "worker": "npm run worker --workspace=00-foundation",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio",
+    "lint": "eslint . --fix",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.30.0",
+    "eslint": "^9.17.0",
+    "typescript": "^5.7.0"
+  }
+}

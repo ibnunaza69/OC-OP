@@ -1,0 +1,55 @@
+hari,hari_ke,jam_ke,jam_mulai,jam_selesai,nama_mapel,id_mapel_emisgtk,guru,id_ptk_emisgtk,status,rombel_target
+Senin,1,1,07:00:00,07:40:00,Informatika,ed7a0b4a2150435fbf1ce3,TITIH NURMALASARI,20284721197003,Belajar Mengajar,XII MAK E
+Senin,1,2,07:40:00,08:20:00,Informatika,ed7a0b4a2150435fbf1ce3,TITIH NURMALASARI,20284721197003,Belajar Mengajar,XII MAK E
+Senin,1,3,08:20:00,09:00:00,Bahasa Arab,95e755dba6a24903823a97,MIQDAD ABDUL MATIN,20284721198005,Belajar Mengajar,XII MAK E
+Senin,1,4,09:00:00,09:40:00,Bahasa Arab,95e755dba6a24903823a97,MIQDAD ABDUL MATIN,20284721198005,Belajar Mengajar,XII MAK E
+Senin,1,5,09:40:00,10:20:00,Prakarya dan Kewirausahaan,efe0dd09e40b4b8baaf763,FATHUL BARRY,20284721101001,Belajar Mengajar,XII MAK E
+Senin,1,6,10:20:00,11:00:00,Ilmu Tafsir,e1c0128c23c34524be7e2e,RAHADIAN SUWANDI,20284721195006,Belajar Mengajar,XII MAK E
+Senin,1,7,11:00:00,11:40:00,Ilmu Tafsir,e1c0128c23c34524be7e2e,RAHADIAN SUWANDI,20284721195006,Belajar Mengajar,XII MAK E
+Senin,1,8,11:40:00,12:20:00,Bahasa Indonesia,3b2362246e454d25821881,Meila Eriska Ayu Pangestika,20284721196013,Belajar Mengajar,XII MAK E
+Senin,1,9,12:20:00,13:00:00,Bahasa Indonesia,3b2362246e454d25821881,Meila Eriska Ayu Pangestika,20284721196013,Belajar Mengajar,XII MAK E
+Selasa,2,1,07:00:00,07:40:00,Ilmu Hadis,ec795af49ce84aca91fe3e,AHMAD ABDUL HAKIM,20284721102002,Belajar Mengajar,XII MAK E
+Selasa,2,2,07:40:00,08:20:00,Ilmu Hadis,ec795af49ce84aca91fe3e,AHMAD ABDUL HAKIM,20284721102002,Belajar Mengajar,XII MAK E
+Selasa,2,3,08:20:00,09:00:00,Ilmu Hadis,ec795af49ce84aca91fe3e,AHMAD ABDUL HAKIM,20284721102002,Belajar Mengajar,XII MAK E
+Selasa,2,4,09:00:00,09:40:00,Alqur'an Hadis,8cefd5e76ceb42d597d70d,Tendi Firmansyah,20284721197010,Belajar Mengajar,XII MAK E
+Selasa,2,5,09:40:00,10:20:00,Alqur'an Hadis,8cefd5e76ceb42d597d70d,Tendi Firmansyah,20284721197010,Belajar Mengajar,XII MAK E
+Selasa,2,6,10:20:00,11:00:00,Bahasa dan Sastra Asing lainnya,34f0866cfc34445594a745,RAHADIAN SUWANDI,20284721195006,Belajar Mengajar,XII MAK E
+Selasa,2,7,11:00:00,11:40:00,Prakarya dan Kewirausahaan,efe0dd09e40b4b8baaf763,FATHUL BARRY,20284721101001,Belajar Mengajar,XII MAK E
+Selasa,2,8,11:40:00,12:20:00,Seni Budaya,ce468fc87628461d99188d,Faris Adilah,20284717193002,Belajar Mengajar,XII MAK E
+Selasa,2,9,12:20:00,13:00:00,Seni Budaya,ce468fc87628461d99188d,Faris Adilah,20284717193002,Belajar Mengajar,XII MAK E
+Rabu,3,1,07:00:00,07:40:00,Aqidah Akhlak,5bb2f9f32ed9473c95d5c1,Tendi Firmansyah,20284721197010,Belajar Mengajar,XII MAK E
+Rabu,3,2,07:40:00,08:20:00,Aqidah Akhlak,5bb2f9f32ed9473c95d5c1,Tendi Firmansyah,20284721197010,Belajar Mengajar,XII MAK E
+Rabu,3,3,08:20:00,09:00:00,,,,,Belajar Mengajar,XII MAK E
+Rabu,3,4,09:00:00,09:40:00,,,,,Belajar Mengajar,XII MAK E
+Rabu,3,5,09:40:00,10:20:00,Sejarah Kebudayaan Islam,0ad3d0bd5eb345b9a82204,Ananda Anggito Yanuardono,20284721196008,Belajar Mengajar,XII MAK E
+Rabu,3,6,10:20:00,11:00:00,Sejarah Kebudayaan Islam,0ad3d0bd5eb345b9a82204,Ananda Anggito Yanuardono,20284721196008,Belajar Mengajar,XII MAK E
+Rabu,3,7,11:00:00,11:40:00,Bahasa Arab (Pendalaman),8e978ae6fbe34febb7b9b1,Furkon,20284721194008,Belajar Mengajar,XII MAK E
+Rabu,3,8,11:40:00,12:20:00,Bahasa Arab (Pendalaman),8e978ae6fbe34febb7b9b1,Furkon,20284721194008,Belajar Mengajar,XII MAK E
+Rabu,3,9,12:20:00,13:00:00,Bahasa Arab (Pendalaman),8e978ae6fbe34febb7b9b1,Furkon,20284721194008,Belajar Mengajar,XII MAK E
+Kamis,4,1,07:00:00,07:40:00,Ushul Fiqih,d174234aeb2f4d06b472a3,CUT EVA NOVITA RESTU,20284721191004,Belajar Mengajar,XII MAK E
+Kamis,4,2,07:40:00,08:20:00,Ushul Fiqih,d174234aeb2f4d06b472a3,CUT EVA NOVITA RESTU,20284721191004,Belajar Mengajar,XII MAK E
+Kamis,4,3,08:20:00,09:00:00,Ushul Fiqih,d174234aeb2f4d06b472a3,CUT EVA NOVITA RESTU,20284721191004,Belajar Mengajar,XII MAK E
+Kamis,4,4,09:00:00,09:40:00,Matematika,59a88f2444f24cd99677f3,NURISMAYANTI,20284721187001,Belajar Mengajar,XII MAK E
+Kamis,4,5,09:40:00,10:20:00,Matematika,59a88f2444f24cd99677f3,NURISMAYANTI,20284721187001,Belajar Mengajar,XII MAK E
+Kamis,4,6,10:20:00,11:00:00,Aqidah Akhlak,5bb2f9f32ed9473c95d5c1,Tendi Firmansyah,20284721197010,Belajar Mengajar,XII MAK E
+Kamis,4,7,11:00:00,11:40:00,Aqidah Akhlak,5bb2f9f32ed9473c95d5c1,Tendi Firmansyah,20284721197010,Belajar Mengajar,XII MAK E
+Kamis,4,8,11:40:00,12:20:00,Fiqih,28da514e240043edb502ad,Edo Kurniawan,20284721191002,Belajar Mengajar,XII MAK E
+Kamis,4,9,12:20:00,13:00:00,Fiqih,28da514e240043edb502ad,Edo Kurniawan,20284721191002,Belajar Mengajar,XII MAK E
+Jumat,5,1,07:00:00,07:40:00,Bahasa Inggris,3a18812a69f24eb5907be3,ENDAH JUBAEDAH,20217579194001,Belajar Mengajar,XII MAK E
+Jumat,5,2,07:40:00,08:20:00,Bahasa Inggris,3a18812a69f24eb5907be3,ENDAH JUBAEDAH,20217579194001,Belajar Mengajar,XII MAK E
+Jumat,5,3,08:20:00,09:00:00,Bahasa Inggris,3a18812a69f24eb5907be3,ENDAH JUBAEDAH,20217579194001,Belajar Mengajar,XII MAK E
+Jumat,5,4,09:00:00,09:40:00,Tahfidz Alqur'an,5dbf992fa12e4aaeb025bc,RIFA AUFA WIBAWA,20284721198007,Belajar Mengajar,XII MAK E
+Jumat,5,5,09:40:00,10:20:00,Tahfidz Alqur'an,5dbf992fa12e4aaeb025bc,RIFA AUFA WIBAWA,20284721198007,Belajar Mengajar,XII MAK E
+Jumat,5,6,10:20:00,11:00:00,Alqur'an Hadis,8cefd5e76ceb42d597d70d,Tendi Firmansyah,20284721197010,Belajar Mengajar,XII MAK E
+Jumat,5,7,11:00:00,11:40:00,Alqur'an Hadis,8cefd5e76ceb42d597d70d,Tendi Firmansyah,20284721197010,Belajar Mengajar,XII MAK E
+Jumat,5,8,11:40:00,12:20:00,,,,,Kosong,XII MAK E
+Jumat,5,9,12:20:00,13:00:00,,,,,Kosong,XII MAK E
+Sabtu,6,1,07:00:00,07:40:00,Pendidikan Pancasila dan Kewarganegaraan,f54059750ec24e55b490ba,RIFA AUFA WIBAWA,20284721198007,Belajar Mengajar,XII MAK E
+Sabtu,6,2,07:40:00,08:20:00,Pendidikan Pancasila dan Kewarganegaraan,f54059750ec24e55b490ba,RIFA AUFA WIBAWA,20284721198007,Belajar Mengajar,XII MAK E
+Sabtu,6,3,08:20:00,09:00:00,"Pendidikan Jasmani, Olahraga, dan Kesehatan",206a070df4cb459fb9723c,ERWINDA SITI ROHIMA,20284717199008,Belajar Mengajar,XII MAK E
+Sabtu,6,4,09:00:00,09:40:00,"Pendidikan Jasmani, Olahraga, dan Kesehatan",206a070df4cb459fb9723c,ERWINDA SITI ROHIMA,20284717199008,Belajar Mengajar,XII MAK E
+Sabtu,6,5,09:40:00,10:20:00,Matematika,59a88f2444f24cd99677f3,NURISMAYANTI,20284721187001,Belajar Mengajar,XII MAK E
+Sabtu,6,6,10:20:00,11:00:00,Matematika,59a88f2444f24cd99677f3,NURISMAYANTI,20284721187001,Belajar Mengajar,XII MAK E
+Sabtu,6,7,11:00:00,11:40:00,Bahasa Indonesia,3b2362246e454d25821881,Meila Eriska Ayu Pangestika,20284721196013,Belajar Mengajar,XII MAK E
+Sabtu,6,8,11:40:00,12:20:00,Bahasa Indonesia,3b2362246e454d25821881,Meila Eriska Ayu Pangestika,20284721196013,Belajar Mengajar,XII MAK E
+Sabtu,6,9,12:20:00,13:00:00,Bahasa dan Sastra Asing lainnya,34f0866cfc34445594a745,RAHADIAN SUWANDI,20284721195006,Belajar Mengajar,XII MAK E

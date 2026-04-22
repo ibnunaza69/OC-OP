@@ -1,0 +1,2569 @@
+{
+  "model": {
+    "model_id": "202847213811B1F0C101",
+    "sekolah_id": 20284721,
+    "nama": "KELAS 11 & 12",
+    "keterangan": null,
+    "max_jam": 9,
+    "libur": "7",
+    "is_aktif": "1",
+    "akun_id": "20284721380BDA998501"
+  },
+  "jadwal": [
+    {
+      "jadwal_id": "202847213C9B35A78101",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 1,
+      "jam_ke": 1,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A635409",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:00:00",
+      "jam_selesai": "07:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847212EC71D77F701",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "TITIH NURMALASARI",
+          "siap_id": "202847212030001",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721197003.1600777201",
+          "padamu_id": "20284721197003",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "0000000077B01B430979",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A635409",
+        "nama": "Informatika"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B35A78102",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 1,
+      "jam_ke": 2,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A635409",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:40:00",
+      "jam_selesai": "08:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847212EC71D77F701",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "TITIH NURMALASARI",
+          "siap_id": "202847212030001",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721197003.1600777201",
+          "padamu_id": "20284721197003",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "0000000077B01B430979",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A635409",
+        "nama": "Informatika"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357D6801",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 1,
+      "jam_ke": 3,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F15",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "08:20:00",
+      "jam_selesai": "09:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "20284721381192EF8C01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "MIQDAD ABDUL MATIN",
+          "siap_id": "202847212420003",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721198005.1723517702",
+          "padamu_id": "20284721198005",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120323",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F15",
+        "nama": "Bahasa Arab"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357D6802",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 1,
+      "jam_ke": 4,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F15",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:00:00",
+      "jam_selesai": "09:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "20284721381192EF8C01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "MIQDAD ABDUL MATIN",
+          "siap_id": "202847212420003",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721198005.1723517702",
+          "padamu_id": "20284721198005",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120323",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F15",
+        "nama": "Bahasa Arab"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D2B401",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 1,
+      "jam_ke": 5,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F27",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:40:00",
+      "jam_selesai": "10:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "20284721381192EF3501",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "FATHUL BARRY",
+          "siap_id": "202847212420002",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721101001.1723522116",
+          "padamu_id": "20284721101001",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120341",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F27",
+        "nama": "Prakarya dan Kewirausahaan"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357EE501",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 1,
+      "jam_ke": 6,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F2A",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "10:20:00",
+      "jam_selesai": "11:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A60433E4701",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "RAHADIAN SUWANDI",
+          "siap_id": "202847212420011",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721195006.1753275494",
+          "padamu_id": "20284721195006",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120344",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F2A",
+        "nama": "Ilmu Tafsir"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357EE502",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 1,
+      "jam_ke": 7,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F2A",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:00:00",
+      "jam_selesai": "11:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A60433E4701",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "RAHADIAN SUWANDI",
+          "siap_id": "202847212420011",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721195006.1753275494",
+          "padamu_id": "20284721195006",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120344",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F2A",
+        "nama": "Ilmu Tafsir"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D32901",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 1,
+      "jam_ke": 8,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F12",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:40:00",
+      "jam_selesai": "12:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C998C601",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "Meila Eriska Ayu Pangestika",
+          "siap_id": "202847212120003",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721196013.1660827945",
+          "padamu_id": "20284721196013",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120320",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F12",
+        "nama": "Bahasa Indonesia"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D32902",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 1,
+      "jam_ke": 9,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F12",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "12:20:00",
+      "jam_selesai": "13:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C998C601",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "Meila Eriska Ayu Pangestika",
+          "siap_id": "202847212120003",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721196013.1660827945",
+          "padamu_id": "20284721196013",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120320",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F12",
+        "nama": "Bahasa Indonesia"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C1A01",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 2,
+      "jam_ke": 1,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F2D",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:00:00",
+      "jam_selesai": "07:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A6035173A01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "AHMAD ABDUL HAKIM",
+          "siap_id": "202847212520002",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721102002.1753263581",
+          "padamu_id": "20284721102002",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120347",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F2D",
+        "nama": "Ilmu Hadis"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C1A02",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 2,
+      "jam_ke": 2,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F2D",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:40:00",
+      "jam_selesai": "08:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A6035173A01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "AHMAD ABDUL HAKIM",
+          "siap_id": "202847212520002",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721102002.1753263581",
+          "padamu_id": "20284721102002",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120347",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F2D",
+        "nama": "Ilmu Hadis"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C1A03",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 2,
+      "jam_ke": 3,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F2D",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "08:20:00",
+      "jam_selesai": "09:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A6035173A01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "AHMAD ABDUL HAKIM",
+          "siap_id": "202847212520002",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721102002.1753263581",
+          "padamu_id": "20284721102002",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120347",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F2D",
+        "nama": "Ilmu Hadis"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357F9501",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 2,
+      "jam_ke": 4,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F03",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:00:00",
+      "jam_selesai": "09:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C99ABD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Tendi Firmansyah",
+          "siap_id": "202847212120008",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721197010.1660828415",
+          "padamu_id": "20284721197010",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120305",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F03",
+        "nama": "Alqur'an Hadis"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357F9502",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 2,
+      "jam_ke": 5,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F03",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:40:00",
+      "jam_selesai": "10:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C99ABD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Tendi Firmansyah",
+          "siap_id": "202847212120008",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721197010.1660828415",
+          "padamu_id": "20284721197010",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120305",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F03",
+        "nama": "Alqur'an Hadis"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D4C201",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 2,
+      "jam_ke": 6,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A63510E",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "10:20:00",
+      "jam_selesai": "11:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A60433E4701",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "RAHADIAN SUWANDI",
+          "siap_id": "202847212420011",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721195006.1753275494",
+          "padamu_id": "20284721195006",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150224140239",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A63510E",
+        "nama": "Bahasa dan Sastra Asing lainnya"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D2C201",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 2,
+      "jam_ke": 7,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F27",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:00:00",
+      "jam_selesai": "11:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "20284721381192EF3501",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "FATHUL BARRY",
+          "siap_id": "202847212420002",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721101001.1723522116",
+          "padamu_id": "20284721101001",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120341",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F27",
+        "nama": "Prakarya dan Kewirausahaan"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D2D001",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 2,
+      "jam_ke": 8,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F21",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:40:00",
+      "jam_selesai": "12:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213594A4E41601",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Faris Adilah",
+          "siap_id": "202847212220007",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84717-20284717193002.1674780315",
+          "padamu_id": "20284717193002",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120335",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F21",
+        "nama": "Seni Budaya"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D2D002",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 2,
+      "jam_ke": 9,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F21",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "12:20:00",
+      "jam_selesai": "13:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213594A4E41601",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Faris Adilah",
+          "siap_id": "202847212220007",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84717-20284717193002.1674780315",
+          "padamu_id": "20284717193002",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120335",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F21",
+        "nama": "Seni Budaya"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D51C01",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 3,
+      "jam_ke": 1,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F06",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:00:00",
+      "jam_selesai": "07:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C99ABD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Tendi Firmansyah",
+          "siap_id": "202847212120008",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721197010.1660828415",
+          "padamu_id": "20284721197010",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120308",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F06",
+        "nama": "Aqidah Akhlak"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D51C02",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 3,
+      "jam_ke": 2,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F06",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:40:00",
+      "jam_selesai": "08:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C99ABD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Tendi Firmansyah",
+          "siap_id": "202847212120008",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721197010.1660828415",
+          "padamu_id": "20284721197010",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120308",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F06",
+        "nama": "Aqidah Akhlak"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": null,
+      "tahun": 2024,
+      "periode": 1,
+      "sekolah_id": 20284721,
+      "rombel_id": null,
+      "hari_ke": 3,
+      "jam_ke": 3,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": null,
+      "prasarana_id": null,
+      "jam_mulai": "08:20:00",
+      "jam_selesai": "09:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "model_id": "202847213811B1F0C101"
+    },
+    {
+      "jadwal_id": null,
+      "tahun": 2024,
+      "periode": 1,
+      "sekolah_id": 20284721,
+      "rombel_id": null,
+      "hari_ke": 3,
+      "jam_ke": 4,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": null,
+      "prasarana_id": null,
+      "jam_mulai": "09:00:00",
+      "jam_selesai": "09:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "model_id": "202847213811B1F0C101"
+    },
+    {
+      "jadwal_id": "202847213C9B357C2F01",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 3,
+      "jam_ke": 5,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F0C",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:40:00",
+      "jam_selesai": "10:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "2028472130F7EF952C01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Ananda Anggito Yanuardono",
+          "siap_id": "202847212020039",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721196008.1616115488",
+          "padamu_id": "20284721196008",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120314",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F0C",
+        "nama": "Sejarah Kebudayaan Islam"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C2F02",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 3,
+      "jam_ke": 6,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F0C",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "10:20:00",
+      "jam_selesai": "11:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "2028472130F7EF952C01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Ananda Anggito Yanuardono",
+          "siap_id": "202847212020039",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721196008.1616115488",
+          "padamu_id": "20284721196008",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120314",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F0C",
+        "nama": "Sejarah Kebudayaan Islam"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357D3601",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 3,
+      "jam_ke": 7,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A63511E",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:00:00",
+      "jam_selesai": "11:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "2028472135944AC1BF01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Furkon",
+          "siap_id": "202847212220006",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721194008.1674432725",
+          "padamu_id": "20284721194008",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000160318110091",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A63511E",
+        "nama": "Bahasa Arab (Pendalaman)"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357D3602",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 3,
+      "jam_ke": 8,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A63511E",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:40:00",
+      "jam_selesai": "12:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "2028472135944AC1BF01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Furkon",
+          "siap_id": "202847212220006",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721194008.1674432725",
+          "padamu_id": "20284721194008",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000160318110091",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A63511E",
+        "nama": "Bahasa Arab (Pendalaman)"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357D3603",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 3,
+      "jam_ke": 9,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A63511E",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "12:20:00",
+      "jam_selesai": "13:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "2028472135944AC1BF01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Furkon",
+          "siap_id": "202847212220006",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721194008.1674432725",
+          "padamu_id": "20284721194008",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000160318110091",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A63511E",
+        "nama": "Bahasa Arab (Pendalaman)"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C7601",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 4,
+      "jam_ke": 1,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F30",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:00:00",
+      "jam_selesai": "07:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213811A2A96E01",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "CUT EVA NOVITA RESTU",
+          "siap_id": "202847212420007",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721191004.1723615003",
+          "padamu_id": "20284721191004",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120350",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F30",
+        "nama": "Ushul Fiqih"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C7602",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 4,
+      "jam_ke": 2,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F30",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:40:00",
+      "jam_selesai": "08:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213811A2A96E01",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "CUT EVA NOVITA RESTU",
+          "siap_id": "202847212420007",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721191004.1723615003",
+          "padamu_id": "20284721191004",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120350",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F30",
+        "nama": "Ushul Fiqih"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C7603",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 4,
+      "jam_ke": 3,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F30",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "08:20:00",
+      "jam_selesai": "09:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213811A2A96E01",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "CUT EVA NOVITA RESTU",
+          "siap_id": "202847212420007",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721191004.1723615003",
+          "padamu_id": "20284721191004",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120350",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F30",
+        "nama": "Ushul Fiqih"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D45A01",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 4,
+      "jam_ke": 4,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F1B",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:00:00",
+      "jam_selesai": "09:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847212EC71DCEB101",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "NURISMAYANTI",
+          "siap_id": "202847212020029",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721187001.1600830432",
+          "padamu_id": "20284721187001",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120329",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F1B",
+        "nama": "Matematika"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D45A02",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 4,
+      "jam_ke": 5,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F1B",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:40:00",
+      "jam_selesai": "10:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847212EC71DCEB101",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "NURISMAYANTI",
+          "siap_id": "202847212020029",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721187001.1600830432",
+          "padamu_id": "20284721187001",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120329",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F1B",
+        "nama": "Matematika"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357F5C01",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 4,
+      "jam_ke": 6,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F06",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "10:20:00",
+      "jam_selesai": "11:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C99ABD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Tendi Firmansyah",
+          "siap_id": "202847212120008",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721197010.1660828415",
+          "padamu_id": "20284721197010",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120308",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F06",
+        "nama": "Aqidah Akhlak"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357F5C02",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 4,
+      "jam_ke": 7,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F06",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:00:00",
+      "jam_selesai": "11:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C99ABD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Tendi Firmansyah",
+          "siap_id": "202847212120008",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721197010.1660828415",
+          "padamu_id": "20284721197010",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120308",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F06",
+        "nama": "Aqidah Akhlak"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D27001",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 4,
+      "jam_ke": 8,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F09",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:40:00",
+      "jam_selesai": "12:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C997F301",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Edo Kurniawan",
+          "siap_id": "202847212220002",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721191002.1660827695",
+          "padamu_id": "20284721191002",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120311",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F09",
+        "nama": "Fiqih"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D27002",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 4,
+      "jam_ke": 9,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F09",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "12:20:00",
+      "jam_selesai": "13:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C997F301",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Edo Kurniawan",
+          "siap_id": "202847212220002",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721191002.1660827695",
+          "padamu_id": "20284721191002",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120311",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F09",
+        "nama": "Fiqih"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C8101",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 5,
+      "jam_ke": 1,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F18",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:00:00",
+      "jam_selesai": "07:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "2028472133694FAE2601",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "ENDAH JUBAEDAH",
+          "siap_id": "202847211620001",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-17579-20217579194001.1506318161",
+          "padamu_id": "20217579194001",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120326",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F18",
+        "nama": "Bahasa Inggris"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C8102",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 5,
+      "jam_ke": 2,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F18",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:40:00",
+      "jam_selesai": "08:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "2028472133694FAE2601",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "ENDAH JUBAEDAH",
+          "siap_id": "202847211620001",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-17579-20217579194001.1506318161",
+          "padamu_id": "20217579194001",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120326",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F18",
+        "nama": "Bahasa Inggris"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C8103",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 5,
+      "jam_ke": 3,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F18",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "08:20:00",
+      "jam_selesai": "09:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "2028472133694FAE2601",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "ENDAH JUBAEDAH",
+          "siap_id": "202847211620001",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-17579-20217579194001.1506318161",
+          "padamu_id": "20217579194001",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120326",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F18",
+        "nama": "Bahasa Inggris"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D57C01",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 5,
+      "jam_ke": 4,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A63512B",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:00:00",
+      "jam_selesai": "09:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A603453CD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "RIFA AUFA WIBAWA",
+          "siap_id": "202847212520001",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721198007.1753172212",
+          "padamu_id": "20284721198007",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000180802000045",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A63512B",
+        "nama": "Tahfidz Alqur'an"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D57C02",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 5,
+      "jam_ke": 5,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A63512B",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:40:00",
+      "jam_selesai": "10:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A603453CD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "RIFA AUFA WIBAWA",
+          "siap_id": "202847212520001",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721198007.1753172212",
+          "padamu_id": "20284721198007",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000180802000045",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A63512B",
+        "nama": "Tahfidz Alqur'an"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D57001",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 5,
+      "jam_ke": 6,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F03",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "10:20:00",
+      "jam_selesai": "11:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C99ABD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Tendi Firmansyah",
+          "siap_id": "202847212120008",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721197010.1660828415",
+          "padamu_id": "20284721197010",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120305",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F03",
+        "nama": "Alqur'an Hadis"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D57002",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 5,
+      "jam_ke": 7,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F03",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:00:00",
+      "jam_selesai": "11:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C99ABD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "Tendi Firmansyah",
+          "siap_id": "202847212120008",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721197010.1660828415",
+          "padamu_id": "20284721197010",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120305",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F03",
+        "nama": "Alqur'an Hadis"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": null,
+      "tahun": 2024,
+      "periode": 1,
+      "sekolah_id": 20284721,
+      "rombel_id": null,
+      "hari_ke": 5,
+      "jam_ke": 8,
+      "jadwal": [
+        0,
+        "Kosong",
+        "",
+        0,
+        0
+      ],
+      "pelajaran_id": null,
+      "prasarana_id": null,
+      "jam_mulai": "11:40:00",
+      "jam_selesai": "12:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": "20284721380BDA998501",
+      "model_id": "202847213811B1F0C101"
+    },
+    {
+      "jadwal_id": null,
+      "tahun": 2024,
+      "periode": 1,
+      "sekolah_id": 20284721,
+      "rombel_id": null,
+      "hari_ke": 5,
+      "jam_ke": 9,
+      "jadwal": [
+        0,
+        "Kosong",
+        "",
+        0,
+        0
+      ],
+      "pelajaran_id": null,
+      "prasarana_id": null,
+      "jam_mulai": "12:20:00",
+      "jam_selesai": "13:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": "20284721380BDA998501",
+      "model_id": "202847213811B1F0C101"
+    },
+    {
+      "jadwal_id": "202847213C9B28D58C01",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 6,
+      "jam_ke": 1,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F0F",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:00:00",
+      "jam_selesai": "07:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A603453CD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "RIFA AUFA WIBAWA",
+          "siap_id": "202847212520001",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721198007.1753172212",
+          "padamu_id": "20284721198007",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120317",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F0F",
+        "nama": "Pendidikan Pancasila dan Kewarganegaraan"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D58C02",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 6,
+      "jam_ke": 2,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F0F",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "07:40:00",
+      "jam_selesai": "08:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A603453CD01",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "RIFA AUFA WIBAWA",
+          "siap_id": "202847212520001",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721198007.1753172212",
+          "padamu_id": "20284721198007",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120317",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F0F",
+        "nama": "Pendidikan Pancasila dan Kewarganegaraan"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C8D01",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 6,
+      "jam_ke": 3,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F24",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "08:20:00",
+      "jam_selesai": "09:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A6005C58A01",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "ERWINDA SITI ROHIMA",
+          "siap_id": "202847212320005",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84717-20284717199008.1692759688",
+          "padamu_id": "20284717199008",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120338",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F24",
+        "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B357C8D02",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 6,
+      "jam_ke": 4,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F24",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:00:00",
+      "jam_selesai": "09:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A6005C58A01",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "ERWINDA SITI ROHIMA",
+          "siap_id": "202847212320005",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84717-20284717199008.1692759688",
+          "padamu_id": "20284717199008",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120338",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F24",
+        "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D44901",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 6,
+      "jam_ke": 5,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F1B",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "09:40:00",
+      "jam_selesai": "10:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847212EC71DCEB101",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "NURISMAYANTI",
+          "siap_id": "202847212020029",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721187001.1600830432",
+          "padamu_id": "20284721187001",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120329",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F1B",
+        "nama": "Matematika"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D44902",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 6,
+      "jam_ke": 6,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F1B",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "10:20:00",
+      "jam_selesai": "11:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847212EC71DCEB101",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "NURISMAYANTI",
+          "siap_id": "202847212020029",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721187001.1600830432",
+          "padamu_id": "20284721187001",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120329",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F1B",
+        "nama": "Matematika"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D31C01",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 6,
+      "jam_ke": 7,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F12",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:00:00",
+      "jam_selesai": "11:40:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C998C601",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "Meila Eriska Ayu Pangestika",
+          "siap_id": "202847212120003",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721196013.1660827945",
+          "padamu_id": "20284721196013",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120320",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F12",
+        "nama": "Bahasa Indonesia"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D31C02",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 6,
+      "jam_ke": 8,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A634F12",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "11:40:00",
+      "jam_selesai": "12:20:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213369C998C601",
+          "is_utama": "1",
+          "kelamin": "P",
+          "nama": "Meila Eriska Ayu Pangestika",
+          "siap_id": "202847212120003",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721196013.1660827945",
+          "padamu_id": "20284721196013",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150210120320",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A634F12",
+        "nama": "Bahasa Indonesia"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    },
+    {
+      "jadwal_id": "202847213C9B28D50401",
+      "tahun": null,
+      "periode": null,
+      "sekolah_id": null,
+      "rombel_id": null,
+      "hari_ke": 6,
+      "jam_ke": 9,
+      "jadwal": [
+        1,
+        "Belajar Mengajar",
+        "",
+        1,
+        1
+      ],
+      "pelajaran_id": "202847212EC23A63510E",
+      "prasarana_id": "20284721320EB98AC1E1",
+      "jam_mulai": "12:20:00",
+      "jam_selesai": "13:00:00",
+      "keterangan": null,
+      "pegawai_utama": null,
+      "pegawai_bantu": null,
+      "akun_id": null,
+      "pegawai": [
+        {
+          "data_id": null,
+          "pegawai_id": "202847213A60433E4701",
+          "is_utama": "1",
+          "kelamin": "L",
+          "nama": "RAHADIAN SUWANDI",
+          "siap_id": "202847212420011",
+          "nuptk": null,
+          "foto": "http://s.sim.siap-online.com/upload/padamu-ptk/202-84721-20284721195006.1753275494",
+          "padamu_id": "20284721195006",
+          "nip": null
+        }
+      ],
+      "pelajaran": {
+        "kurikulum_id": "00000000150224140239",
+        "singkat": null,
+        "k_paket_kurikulum": 5,
+        "pelajaran_id": "202847212EC23A63510E",
+        "nama": "Bahasa dan Sastra Asing lainnya"
+      },
+      "prasarana": {
+        "prasarana_id": "20284721320EB98AC1E1",
+        "nama": "GEDUNG SEKOLAH"
+      }
+    }
+  ],
+  "total": 50,
+  "alokasi": 51,
+  "kelebihan": 6,
+  "is_lebih": false,
+  "errors": []
+}

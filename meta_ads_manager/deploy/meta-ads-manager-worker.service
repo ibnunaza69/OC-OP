@@ -1,0 +1,15 @@
+[Unit]
+Description=Meta Ads Manager Worker
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/msppmh/.openclaw/workspace/meta_ads_manager
+EnvironmentFile=/home/msppmh/.openclaw/workspace/meta_ads_manager/.env
+ExecStart=/usr/bin/npm run worker --workspace=00-foundation
+Restart=always
+RestartSec=3
+User=msppmh
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,21 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "..",
+    "tsBuildInfoFile": "./dist/.tsbuildinfo"
+  },
+  "include": [
+    "src/**/*",
+    "../01-manage-campaigns/src/**/*",
+    "../02-ads-analysis/src/**/*",
+    "../03-start-stop-ads/src/**/*",
+    "../04-budget-control/src/**/*",
+    "../05-kie-image-generator/src/**/*",
+    "../06-copywriting-lab/src/**/*",
+    "../07-rules-management/src/**/*",
+    "../08-video-generator/src/**/*",
+    "../09-dashboard-monitoring/src/**/*"
+  ],
+  "exclude": ["node_modules", "dist"]
+}

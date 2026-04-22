@@ -1,0 +1,17 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "..",
+    "tsBuildInfoFile": "./dist/.tsbuildinfo"
+  },
+  "include": [
+    "src/**/*",
+    "../00-foundation/src/audit/index.ts",
+    "../00-foundation/src/config/env.ts",
+    "../00-foundation/src/config/logger.ts",
+    "../00-foundation/src/db/index.ts",
+    "../00-foundation/src/db/schema.ts"
+  ],
+  "exclude": ["node_modules", "dist"]
+}

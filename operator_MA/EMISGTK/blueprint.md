@@ -47,8 +47,12 @@ Flow ini sudah terverifikasi untuk akun PTK yang bisa login langsung tanpa SSO a
 - Kredensial login PTK EMISGTK yang pernah diberikan operator disimpan lokal di file terbatas: `operator_MA/shared/.secrets/emisgtk_ptk_accounts.json`.
 - File kredensial lokal itu dipakai ulang untuk otomasi login PTK, termasuk pengecekan `Insentif Non-ASN`, tanpa perlu operator mengirim file yang sama berulang kali.
 - Saat butuh rekap pengecekan terbaru, gunakan script: `operator_MA/shared/scripts/check_emisgtk_insentif_non_asn.py`.
+- Untuk pengiriman Telegram otomatis yang ringkas dan hanya mengirim delta/perubahan terbaru, gunakan: `operator_MA/shared/scripts/send_emisgtk_insentif_non_asn_report.py`.
+- Laporan terbaru sekarang membawa label fungsi (`Guru`/`Staf` jika ada di sumber data) dan pemisahan jenis kelamin (`Laki-laki` / `Perempuan` / `Belum diketahui`).
 - Hasil terbaru disimpan di:
   - `operator_MA/EMISGTK/automation/insentif_non_asn_check_latest.csv`
   - `operator_MA/EMISGTK/automation/insentif_non_asn_check_latest.md`
+  - `operator_MA/EMISGTK/automation/insentif_non_asn_check_latest_compact.md`
   - `operator_MA/EMISGTK/automation/insentif_non_asn_check_latest.json`
+- State perbandingan laporan otomatis disimpan lokal di `operator_MA/EMISGTK/automation/insentif_non_asn_last_sent_state.json` dan tidak perlu dikirim ke git.
 - Setelah aktivasi berhasil, status bisa berubah menjadi sudah aktif dan badge peringatan pada menu aktivasi hilang.

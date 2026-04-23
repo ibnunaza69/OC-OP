@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
 import csv
 import json
-import os
 import re
 import sys
-import zipfile
-import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from html.parser import HTMLParser
 from pathlib import Path
@@ -19,9 +16,11 @@ WORKSPACE = Path("/home/msppmh/.openclaw/workspace")
 ACTIVE_CSV = WORKSPACE / "operator_MA/EMISGTK/automation/aktivasi_ptk_batch_result_2026-04-22.csv"
 SECURE_JSON = WORKSPACE / "operator_MA/shared/.secrets/emisgtk_ptk_accounts.json"
 OUT_DIR = WORKSPACE / "operator_MA/EMISGTK/automation"
+META_CSV = OUT_DIR / "daftar_ptk_jenis_kelamin_dari_nik.csv"
 LATEST_CSV = OUT_DIR / "insentif_non_asn_check_latest.csv"
 LATEST_MD = OUT_DIR / "insentif_non_asn_check_latest.md"
 LATEST_JSON = OUT_DIR / "insentif_non_asn_check_latest.json"
+LATEST_COMPACT_MD = OUT_DIR / "insentif_non_asn_check_latest_compact.md"
 
 
 class InputParser(HTMLParser):
@@ -52,6 +51,23 @@ def load_active_users() -> dict[str, dict]:
     with ACTIVE_CSV.open(newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     return {row["Username"]: row for row in rows if row["login"] == "berhasil"}
+
+
+def load_people_meta() -> dict[str, dict[str, str]]:
+    meta: dict[str, dict[str, str]] = {}
+    if not META_CSV.exists():
+        return meta
+
+    with META_CSV.open(newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            nama_key = row.get("nama", "").strip().lower()
+            if not nama_key:
+                continue
+            meta[nama_key] = {
+                "fungsi": (row.get("fungsi") or "Belum diketahui").strip() or "Belum diketahui",
+                "jenis_kelamin": (row.get("jenis_kelamin") or "Belum diketahui").strip() or "Belum diketahui",
+            }
+    return meta
 
 
 def parse_page(text: str) -> dict:
@@ -126,10 +142,53 @@ def login_and_fetch(username: str, password: str) -> dict:
     return parsed
 
 
+def status_label(row: dict) -> str:
+    if row.get("error"):
+        return "bermasalah"
+    if row.get("page_status") == "sudah_mengajukan":
+        return "sudah"
+    if row.get("page_status") == "belum_mengajukan":
+        return "belum"
+    return "tidak_diketahui"
+
+
+def summarize_bucket(rows: list[dict]) -> str:
+    if not rows:
+        return "0"
+    fungsi_map: dict[str, int] = {}
+    for row in rows:
+        fungsi = row.get("fungsi") or "Belum diketahui"
+        fungsi_map[fungsi] = fungsi_map.get(fungsi, 0) + 1
+    detail = ", ".join(f"{fungsi}:{jumlah}" for fungsi, jumlah in sorted(fungsi_map.items()))
+    return f"{len(rows)} ({detail})"
+
+
+def format_names(rows: list[dict], include_error: bool = False) -> str:
+    if not rows:
+        return "-"
+    items = []
+    for row in rows:
+        label = f"{row['nama']} [{row.get('fungsi', 'Belum diketahui')}]"
+        if include_error and row.get("error"):
+            label += f" ({row['error']})"
+        items.append(label)
+    return ", ".join(items)
+
+
+def split_by_gender(rows: list[dict]) -> dict[str, list[dict]]:
+    buckets = {"Laki-laki": [], "Perempuan": [], "Belum diketahui": []}
+    for row in rows:
+        jk = row.get("jenis_kelamin") or "Belum diketahui"
+        if jk not in buckets:
+            jk = "Belum diketahui"
+        buckets[jk].append(row)
+    return buckets
+
+
 def build_markdown(results: list[dict]) -> str:
-    sudah = [r for r in results if r.get("page_status") == "sudah_mengajukan"]
-    belum = [r for r in results if r.get("page_status") == "belum_mengajukan"]
-    bermasalah = [r for r in results if r.get("error")]
+    sudah = [r for r in results if status_label(r) == "sudah"]
+    belum = [r for r in results if status_label(r) == "belum"]
+    bermasalah = [r for r in results if status_label(r) == "bermasalah"]
 
     lines = []
     lines.append("# Laporan Pengajuan Insentif Non-ASN EMISGTK")
@@ -140,30 +199,61 @@ def build_markdown(results: list[dict]) -> str:
     lines.append(f"- Akun bermasalah: {len(bermasalah)}")
     lines.append("")
 
-    lines.append("## Sudah mengajukan")
-    for i, row in enumerate(sudah, start=1):
-        extra = f" — detail {row['detail_count']}"
-        if row.get("first_row_summary"):
-            extra += f" — {row['first_row_summary']}"
-        lines.append(f"{i}. {row['nama']}{extra}")
-    if not sudah:
-        lines.append("- Tidak ada")
-    lines.append("")
+    for title, rows, include_error in [
+        ("Sudah mengajukan", sudah, False),
+        ("Belum mengajukan", belum, False),
+        ("Akun bermasalah", bermasalah, True),
+    ]:
+        lines.append(f"## {title}")
+        buckets = split_by_gender(rows)
+        for jk in ["Laki-laki", "Perempuan", "Belum diketahui"]:
+            subset = buckets[jk]
+            if not subset:
+                continue
+            lines.append(f"### {jk} — {summarize_bucket(subset)}")
+            for i, row in enumerate(subset, start=1):
+                extra = ""
+                if not include_error and row.get("detail_count"):
+                    extra = f" — detail {row['detail_count']}"
+                    if row.get("first_row_summary"):
+                        extra += f" — {row['first_row_summary']}"
+                if include_error and row.get("error"):
+                    extra = f" — {row['error']}"
+                lines.append(f"{i}. {row['nama']} [{row.get('fungsi', 'Belum diketahui')}]{extra}")
+        if not any(buckets.values()):
+            lines.append("- Tidak ada")
+        lines.append("")
 
-    lines.append("## Belum mengajukan")
-    for i, row in enumerate(belum, start=1):
-        lines.append(f"{i}. {row['nama']}")
-    if not belum:
-        lines.append("- Tidak ada")
-    lines.append("")
+    return "\n".join(lines)
 
-    lines.append("## Akun bermasalah")
-    for i, row in enumerate(bermasalah, start=1):
-        lines.append(f"{i}. {row['nama']} — {row['error']}")
-    if not bermasalah:
-        lines.append("- Tidak ada")
-    lines.append("")
 
+def build_compact_markdown(results: list[dict]) -> str:
+    buckets = {
+        "sudah": [r for r in results if status_label(r) == "sudah"],
+        "belum": [r for r in results if status_label(r) == "belum"],
+        "bermasalah": [r for r in results if status_label(r) == "bermasalah"],
+    }
+    lines = []
+    lines.append("EMISGTK • Insentif Non-ASN")
+    lines.append(
+        f"Total {len(results)} | Sudah {len(buckets['sudah'])} | Belum {len(buckets['belum'])} | Bermasalah {len(buckets['bermasalah'])}"
+    )
+
+    labels = {
+        "sudah": "SUDAH",
+        "belum": "BELUM",
+        "bermasalah": "BERMASALAH",
+    }
+    for key in ["sudah", "belum", "bermasalah"]:
+        lines.append("")
+        lines.append(labels[key])
+        by_gender = split_by_gender(buckets[key])
+        for jk in ["Laki-laki", "Perempuan", "Belum diketahui"]:
+            subset = by_gender[jk]
+            if not subset:
+                continue
+            prefix = "L" if jk == "Laki-laki" else "P" if jk == "Perempuan" else "?"
+            lines.append(f"- {prefix}: {format_names(subset, include_error=(key == 'bermasalah'))}")
     return "\n".join(lines)
 
 
@@ -171,14 +261,18 @@ def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
     active_users = load_active_users()
+    people_meta = load_people_meta()
     accounts = [a for a in load_accounts() if a.username in active_users]
     results = []
 
     for idx, acc in enumerate(accounts, start=1):
         info = login_and_fetch(acc.username, acc.password)
+        meta = people_meta.get(acc.nama.strip().lower(), {})
         row = {
             "nama": acc.nama,
             "username": acc.username,
+            "fungsi": meta.get("fungsi", "Belum diketahui"),
+            "jenis_kelamin": meta.get("jenis_kelamin", "Belum diketahui"),
             "emisgtk_active_status": active_users[acc.username]["status"],
             **info,
         }
@@ -188,6 +282,8 @@ def main():
     fieldnames = [
         "nama",
         "username",
+        "fungsi",
+        "jenis_kelamin",
         "emisgtk_active_status",
         "login_ok",
         "error",
@@ -206,6 +302,7 @@ def main():
 
     LATEST_JSON.write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
     LATEST_MD.write_text(build_markdown(results), encoding="utf-8")
+    LATEST_COMPACT_MD.write_text(build_compact_markdown(results), encoding="utf-8")
 
     sudah = [r for r in results if r.get("page_status") == "sudah_mengajukan"]
     belum = [r for r in results if r.get("page_status") == "belum_mengajukan"]
@@ -216,6 +313,7 @@ def main():
         "belum_mengajukan": len(belum),
         "bermasalah": len(bermasalah),
         "latest_md": str(LATEST_MD),
+        "latest_compact_md": str(LATEST_COMPACT_MD),
         "latest_csv": str(LATEST_CSV),
     }, ensure_ascii=False))
 

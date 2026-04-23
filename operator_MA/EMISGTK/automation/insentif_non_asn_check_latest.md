@@ -6,6 +6,9 @@ Laki-laki
 • Mesha Gilang Pratama
 • Edo Kurniawan
 • Suswanto
+• IBNU NAJA JUHAEDIN
+• Farih Michael Huda
+• AHMAD SURYADI
 • Ananda Anggito Yanuardono
 • Muhammad Yusran Hadi
 • Adi Rohimat Ramadan
@@ -19,12 +22,6 @@ Perempuan
 • AI AISYATUL MARDIYAH
 • FADHILAH ANGGRAINI PANE
 • ROSMALA IBRAHIM
-
-Belum diketahui
-
-• IBNU NAJA JUHAEDIN
-• Farih Michael Huda
-• AHMAD SURYADI
 
 BELUM MENGAJUKAN
 

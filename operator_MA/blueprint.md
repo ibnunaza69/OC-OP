@@ -19,6 +19,8 @@ Folder induk untuk semua analisa, eksperimen, dokumentasi, dan otomatisasi situs
 - Simpan analisa teknis di folder `research/`
 - Simpan script, selector, request pattern, dan eksperimen runnable di `automation/`
 - Simpan catatan operasional manusia di `notes/`
+- Untuk semua tugas yang memakai jadwal, reminder, cron, atau pengiriman berbasis waktu yang sudah ditentukan operator, gunakan zona waktu **WIB / Asia/Jakarta** sebagai default, kecuali operator meminta zona waktu lain secara eksplisit.
+- Jika menulis jadwal di dokumen atau mengonfigurasi scheduler, tulis dan setel waktunya langsung dengan patokan **WIB / Asia/Jakarta** agar tidak bergeser dari kebiasaan operator.
 - Update `MEMORY.md` jika ada keputusan penting jangka panjang
 - Update `TOOLS.md` jika ada detail alat/lingkungan yang perlu diingat
 

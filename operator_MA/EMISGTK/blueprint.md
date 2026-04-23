@@ -47,7 +47,8 @@ Flow ini sudah terverifikasi untuk akun PTK yang bisa login langsung tanpa SSO a
 - Kredensial login PTK EMISGTK yang pernah diberikan operator disimpan lokal di file terbatas: `operator_MA/shared/.secrets/emisgtk_ptk_accounts.json`.
 - File kredensial lokal itu dipakai ulang untuk otomasi login PTK, termasuk pengecekan `Insentif Non-ASN`, tanpa perlu operator mengirim file yang sama berulang kali.
 - Saat butuh rekap pengecekan terbaru, gunakan script: `operator_MA/shared/scripts/check_emisgtk_insentif_non_asn.py`.
-- Untuk pengiriman Telegram otomatis yang ringkas dan hanya mengirim delta/perubahan terbaru, gunakan: `operator_MA/shared/scripts/send_emisgtk_insentif_non_asn_report.py`.
+- Untuk pengiriman Telegram otomatis laporan Insentif Non-ASN, gunakan: `operator_MA/shared/scripts/send_emisgtk_insentif_non_asn_report.py`.
+- Semua jadwal kirim otomatis untuk operator mengikuti zona waktu default **WIB / Asia/Jakarta**, kecuali operator meminta zona waktu lain.
 - Laporan terbaru sekarang membawa label fungsi (`Guru`/`Staf` jika ada di sumber data) dan pemisahan jenis kelamin (`Laki-laki` / `Perempuan` / `Belum diketahui`).
 - Hasil terbaru disimpan di:
   - `operator_MA/EMISGTK/automation/insentif_non_asn_check_latest.csv`

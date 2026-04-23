@@ -12,7 +12,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "IRFAN ALKHOTIRI",
@@ -27,7 +28,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "Tommi",
@@ -42,7 +56,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "Faris Adilah",
@@ -57,7 +72,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 12,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "Siti Fatimah",
@@ -72,7 +100,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "Mi'arini",
@@ -87,7 +128,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "HAFIZHAH RAHMAN",
@@ -102,7 +144,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "ERWINDA SITI ROHIMA",
@@ -117,7 +172,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 12,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "PUTRI",
@@ -132,7 +200,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 12,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "YURIKO REINA GUSTIANI",
@@ -147,7 +228,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 10,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": true,
+    "no_npwp_filled": true,
+    "has_rekening": true,
+    "bank_selected": true,
+    "cabang_rekening_filled": true,
+    "no_rekening_filled": true,
+    "nama_rekening_filled": true,
+    "nama_ibu_filled": true,
+    "npwp_rekening_ok": true,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "NADIA MUFIDA",
@@ -162,7 +256,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 10,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "FATHUL BARRY",
@@ -177,7 +284,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 10,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "YAMILA AZ ZAHRAH",
@@ -201,7 +321,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 10,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "Mesha Gilang Pratama",
@@ -216,7 +349,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "NURISMAYANTI",
@@ -231,7 +365,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "Edo Kurniawan",
@@ -246,7 +381,8 @@
     "first_row_summary": "Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "Suswanto",
@@ -261,7 +397,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "CUT EVA NOVITA RESTU",
@@ -276,7 +413,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 11,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": true,
+    "bank_selected": true,
+    "cabang_rekening_filled": true,
+    "no_rekening_filled": true,
+    "nama_rekening_filled": true,
+    "nama_ibu_filled": true,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "IBNU NAJA JUHAEDIN",
@@ -291,7 +441,8 @@
     "first_row_summary": "Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "EVITA SYARI",
@@ -306,7 +457,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "WINDA NALA SARI",
@@ -321,7 +473,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "Farih Michael Huda",
@@ -336,7 +501,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "Furkon",
@@ -351,7 +517,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 12,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "AHMAD SURYADI",
@@ -366,7 +545,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "RAHADIAN SUWANDI",
@@ -381,7 +561,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 10,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "AI AISYATUL MARDIYAH",
@@ -396,7 +589,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "Ananda Anggito Yanuardono",
@@ -411,7 +605,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "Abdul Munir",
@@ -426,7 +621,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 10,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "Muhammad Yusran Hadi",
@@ -441,7 +649,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "Meila Eriska Ayu Pangestika",
@@ -456,7 +665,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "Ahmad Ukasa Asqolani",
@@ -471,7 +693,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "TITIH NURMALASARI",
@@ -486,7 +721,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 11,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "FADHILAH ANGGRAINI PANE",
@@ -501,7 +749,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "ROSMALA IBRAHIM",
@@ -516,7 +765,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "Tendi Firmansyah",
@@ -531,7 +781,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "ARDILA",
@@ -546,7 +809,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 10,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "AULIA IMANI RIYAHANNA",
@@ -561,7 +837,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "RAODATUL JANNAH",
@@ -576,7 +865,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "MIQDAD ABDUL MATIN",
@@ -591,7 +893,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 11,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "RIFA AUFA WIBAWA",
@@ -606,7 +921,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 10,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "Andono Rizki Satriahadi",
@@ -621,7 +949,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 12,
+    "validation_total": 13,
+    "validation_ok": false,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "validasi persyaratannya belum memenuhi syarat"
   },
   {
     "nama": "Putri Nila Amina",
@@ -636,7 +977,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "Adi Rohimat Ramadan",
@@ -651,7 +1005,8 @@
     "first_row_summary": "Disetujui | Belum | Belum | Belum",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "alasan_belum": ""
   },
   {
     "nama": "AHMAD MARUF",
@@ -666,7 +1021,20 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   },
   {
     "nama": "ATIKAH RAMADANTHI",
@@ -690,6 +1058,19 @@
     "first_row_summary": "",
     "has_create_button": true,
     "login_ok": true,
-    "error": ""
+    "error": "",
+    "validation_passed": 13,
+    "validation_total": 13,
+    "validation_ok": true,
+    "has_npwp": false,
+    "no_npwp_filled": false,
+    "has_rekening": false,
+    "bank_selected": false,
+    "cabang_rekening_filled": false,
+    "no_rekening_filled": false,
+    "nama_rekening_filled": false,
+    "nama_ibu_filled": false,
+    "npwp_rekening_ok": false,
+    "alasan_belum": "data NPWP & Rekening belum diisi/ belum lengkap"
   }
 ]

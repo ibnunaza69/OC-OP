@@ -28,11 +28,10 @@ def current_snapshot(rows: list[dict]) -> dict[str, dict]:
     for row in rows:
         snapshot[row['username']] = {
             'nama': row['nama'],
-            'fungsi': row.get('fungsi', 'Belum diketahui'),
             'jenis_kelamin': row.get('jenis_kelamin', 'Belum diketahui'),
             'status': 'bermasalah' if row.get('error') else row.get('page_status', 'tidak_diketahui'),
             'error': row.get('error', ''),
-            'summary': row.get('first_row_summary', ''),
+            'alasan_belum': row.get('alasan_belum', ''),
         }
     return snapshot
 
@@ -55,11 +54,12 @@ def gender_prefix(jk: str) -> str:
 
 
 def row_line(row: dict) -> str:
-    base = f"- {row['nama']} [{gender_prefix(row.get('jenis_kelamin', 'Belum diketahui'))}/{row.get('fungsi', 'Belum diketahui')}]"
+    base = f"- {row['nama']} [{gender_prefix(row.get('jenis_kelamin', 'Belum diketahui'))}]"
     if row.get('status') == 'bermasalah' and row.get('error'):
         return base + f" → BERMASALAH ({row['error']})"
-    extra = f" ({row['summary']})" if row.get('summary') else ''
-    return base + f" → {label_status(row.get('status', 'tidak_diketahui'))}{extra}"
+    if row.get('status') == 'belum_mengajukan' and row.get('alasan_belum'):
+        return base + f" → BELUM | {row['alasan_belum']}"
+    return base + f" → {label_status(row.get('status', 'tidak_diketahui'))}"
 
 
 def build_message(rows: list[dict], previous: dict[str, dict]):

@@ -1,14 +1,68 @@
-EMISGTK • Insentif Non-ASN
-Total 47 | Sudah 17 | Belum 28 | Bermasalah 2
+SUDAH MENGAJUKAN
 
-SUDAH
-- L: Tommi [Guru], Mesha Gilang Pratama [Guru], Edo Kurniawan [Guru], Suswanto [Guru], Ananda Anggito Yanuardono [Guru], Muhammad Yusran Hadi [Guru], Adi Rohimat Ramadan [Guru]
-- P: ENDAH JUBAEDAH [Guru], Mi'arini [Guru], NURISMAYANTI [Guru], EVITA SYARI [Guru], AI AISYATUL MARDIYAH [Guru], FADHILAH ANGGRAINI PANE [Guru], ROSMALA IBRAHIM [Guru]
-- ?: IBNU NAJA JUHAEDIN [Belum diketahui], Farih Michael Huda [Belum diketahui], AHMAD SURYADI [Belum diketahui]
+Laki-laki
 
-BELUM
-- L: IRFAN ALKHOTIRI [Guru], Faris Adilah [Guru], FATHUL BARRY [Guru], AHMAD ABDUL HAKIM [Guru], Furkon [Guru], RAHADIAN SUWANDI [Guru], Abdul Munir [Guru], Ahmad Ukasa Asqolani [Guru], Tendi Firmansyah [Guru], MIQDAD ABDUL MATIN [Guru], RIFA AUFA WIBAWA [Guru], Andono Rizki Satriahadi [Guru], AHMAD MARUF [Guru], MUSLIHIN [Guru]
-- P: Siti Fatimah [Guru], HAFIZHAH RAHMAN [Guru], ERWINDA SITI ROHIMA [Guru], PUTRI [Guru], YURIKO REINA GUSTIANI [Guru], NADIA MUFIDA [Guru], CUT EVA NOVITA RESTU [Guru], WINDA NALA SARI [Guru], Meila Eriska Ayu Pangestika [Guru], TITIH NURMALASARI [Guru], ARDILA [Guru], AULIA IMANI RIYAHANNA [Guru], RAODATUL JANNAH [Guru], Putri Nila Amina [Guru]
+• Tommi
+• Mesha Gilang Pratama
+• Edo Kurniawan
+• Suswanto
+• Ananda Anggito Yanuardono
+• Muhammad Yusran Hadi
+• Adi Rohimat Ramadan
 
-BERMASALAH
-- ?: YAMILA AZ ZAHRAH [Belum diketahui] (akun_tidak_aktif), ATIKAH RAMADANTHI [Belum diketahui] (akun_tidak_aktif)
+Perempuan
+
+• ENDAH JUBAEDAH
+• Mi'arini
+• NURISMAYANTI
+• EVITA SYARI
+• AI AISYATUL MARDIYAH
+• FADHILAH ANGGRAINI PANE
+• ROSMALA IBRAHIM
+
+Belum diketahui
+
+• IBNU NAJA JUHAEDIN
+• Farih Michael Huda
+• AHMAD SURYADI
+
+BELUM MENGAJUKAN
+
+Laki-laki
+
+• IRFAN ALKHOTIRI | data NPWP & Rekening belum diisi/ belum lengkap
+• Faris Adilah | validasi persyaratannya belum memenuhi syarat
+• FATHUL BARRY | validasi persyaratannya belum memenuhi syarat
+• AHMAD ABDUL HAKIM | validasi persyaratannya belum memenuhi syarat
+• Furkon | validasi persyaratannya belum memenuhi syarat
+• RAHADIAN SUWANDI | validasi persyaratannya belum memenuhi syarat
+• Abdul Munir | validasi persyaratannya belum memenuhi syarat
+• Ahmad Ukasa Asqolani | data NPWP & Rekening belum diisi/ belum lengkap
+• Tendi Firmansyah | data NPWP & Rekening belum diisi/ belum lengkap
+• MIQDAD ABDUL MATIN | validasi persyaratannya belum memenuhi syarat
+• RIFA AUFA WIBAWA | validasi persyaratannya belum memenuhi syarat
+• Andono Rizki Satriahadi | validasi persyaratannya belum memenuhi syarat
+• AHMAD MARUF | data NPWP & Rekening belum diisi/ belum lengkap
+• MUSLIHIN | data NPWP & Rekening belum diisi/ belum lengkap
+
+Perempuan
+
+• Siti Fatimah | data NPWP & Rekening belum diisi/ belum lengkap
+• HAFIZHAH RAHMAN | data NPWP & Rekening belum diisi/ belum lengkap
+• ERWINDA SITI ROHIMA | validasi persyaratannya belum memenuhi syarat
+• PUTRI | validasi persyaratannya belum memenuhi syarat
+• YURIKO REINA GUSTIANI | validasi persyaratannya belum memenuhi syarat
+• NADIA MUFIDA | validasi persyaratannya belum memenuhi syarat
+• CUT EVA NOVITA RESTU | validasi persyaratannya belum memenuhi syarat
+• WINDA NALA SARI | data NPWP & Rekening belum diisi/ belum lengkap
+• Meila Eriska Ayu Pangestika | data NPWP & Rekening belum diisi/ belum lengkap
+• TITIH NURMALASARI | validasi persyaratannya belum memenuhi syarat
+• ARDILA | validasi persyaratannya belum memenuhi syarat
+• AULIA IMANI RIYAHANNA | data NPWP & Rekening belum diisi/ belum lengkap
+• RAODATUL JANNAH | data NPWP & Rekening belum diisi/ belum lengkap
+• Putri Nila Amina | data NPWP & Rekening belum diisi/ belum lengkap
+
+AKUN BERMASALAH
+
+• YAMILA AZ ZAHRAH | akun_tidak_aktif
+• ATIKAH RAMADANTHI | akun_tidak_aktif

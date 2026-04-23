@@ -12,6 +12,8 @@ import requests
 BASE = "https://dev-emisgtk.kemenag.go.id"
 LOGIN_URL = f"{BASE}/login"
 PENGAJUAN_URL = f"{BASE}/tunjangan/pengajuan-insentif/ptk/"
+BUAT_PENGAJUAN_URL = f"{BASE}/tunjangan/pengajuan-insentif/ptk/buat/"
+NPWP_URL = f"{BASE}/identitas/biodata/?tab=npwp"
 WORKSPACE = Path("/home/msppmh/.openclaw/workspace")
 ACTIVE_CSV = WORKSPACE / "operator_MA/EMISGTK/automation/aktivasi_ptk_batch_result_2026-04-22.csv"
 SECURE_JSON = WORKSPACE / "operator_MA/shared/.secrets/emisgtk_ptk_accounts.json"
@@ -31,6 +33,43 @@ class InputParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         if tag.lower() == "input":
             self.inputs.append(dict(attrs))
+
+
+class FormFieldParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.fields: dict[str, dict] = {}
+        self.current_select: str | None = None
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        attrs = dict(attrs)
+        if tag == "input":
+            name = attrs.get("name") or attrs.get("id")
+            if not name:
+                return
+            self.fields[name] = {
+                "tag": "input",
+                "type": attrs.get("type", "text"),
+                "value": attrs.get("value", ""),
+                "checked": "checked" in attrs,
+            }
+        elif tag == "select":
+            name = attrs.get("name") or attrs.get("id")
+            if not name:
+                return
+            self.current_select = name
+            self.fields[name] = {
+                "tag": "select",
+                "value": "",
+            }
+        elif tag == "option" and self.current_select:
+            if "selected" in attrs:
+                self.fields[self.current_select]["value"] = attrs.get("value", "")
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "select":
+            self.current_select = None
 
 
 @dataclass
@@ -107,6 +146,60 @@ def parse_page(text: str) -> dict:
     }
 
 
+def parse_validation_page(text: str) -> dict:
+    m = re.search(r"Validasi Persyaratan.*?badge[^>]*>\s*(\d+)\s*/\s*(\d+)\s*<", text, re.I | re.S)
+    validation_ok = None
+    passed = total = None
+    if m:
+        passed = int(m.group(1))
+        total = int(m.group(2))
+        validation_ok = passed >= total
+    return {
+        "validation_passed": passed,
+        "validation_total": total,
+        "validation_ok": validation_ok,
+    }
+
+
+def parse_npwp_page(text: str) -> dict:
+    parser = FormFieldParser()
+    parser.feed(text)
+    fields = parser.fields
+
+    has_npwp = bool(fields.get("has_npwp", {}).get("checked"))
+    no_npwp = (fields.get("no_npwp", {}).get("value") or "").strip()
+    has_rekening = bool(fields.get("has_rekening", {}).get("checked"))
+    k_bank = (fields.get("k_bank", {}).get("value") or "").strip()
+    cabang_rekening = (fields.get("cabang_rekening", {}).get("value") or "").strip()
+    no_rekening = (fields.get("no_rekening", {}).get("value") or "").strip()
+    nama_rekening = (fields.get("nama_rekening", {}).get("value") or "").strip()
+    nama_ibu = (fields.get("nama_ibu", {}).get("value") or "").strip()
+
+    npwp_ok = has_npwp and bool(no_npwp)
+    rekening_ok = has_rekening and all([k_bank, cabang_rekening, no_rekening, nama_rekening, nama_ibu])
+    npwp_rekening_ok = npwp_ok and rekening_ok
+
+    return {
+        "has_npwp": has_npwp,
+        "no_npwp_filled": bool(no_npwp),
+        "has_rekening": has_rekening,
+        "bank_selected": bool(k_bank),
+        "cabang_rekening_filled": bool(cabang_rekening),
+        "no_rekening_filled": bool(no_rekening),
+        "nama_rekening_filled": bool(nama_rekening),
+        "nama_ibu_filled": bool(nama_ibu),
+        "npwp_rekening_ok": npwp_rekening_ok,
+    }
+
+
+def classify_belum_reason(validation: dict, npwp: dict) -> str:
+    if validation.get("validation_ok") is False:
+        return "validasi persyaratannya belum memenuhi syarat"
+    if not npwp.get("npwp_rekening_ok", True):
+        return "data NPWP & Rekening belum diisi/ belum lengkap"
+    return "alasan belum terdeteksi"
+
+
 def login_and_fetch(username: str, password: str) -> dict:
     s = requests.Session()
     s.headers.update({"User-Agent": "Mozilla/5.0"})
@@ -139,6 +232,18 @@ def login_and_fetch(username: str, password: str) -> dict:
     parsed = parse_page(r3.text)
     parsed["login_ok"] = True
     parsed["error"] = ""
+
+    if parsed.get("page_status") == "belum_mengajukan":
+        r4 = s.get(BUAT_PENGAJUAN_URL, timeout=30)
+        validation = parse_validation_page(r4.text) if r4.status_code == 200 else {}
+        r5 = s.get(NPWP_URL, timeout=30)
+        npwp = parse_npwp_page(r5.text) if r5.status_code == 200 else {}
+        parsed.update(validation)
+        parsed.update(npwp)
+        parsed["alasan_belum"] = classify_belum_reason(validation, npwp)
+    else:
+        parsed["alasan_belum"] = ""
+
     return parsed
 
 
@@ -152,23 +257,14 @@ def status_label(row: dict) -> str:
     return "tidak_diketahui"
 
 
-def summarize_bucket(rows: list[dict]) -> str:
-    if not rows:
-        return "0"
-    fungsi_map: dict[str, int] = {}
-    for row in rows:
-        fungsi = row.get("fungsi") or "Belum diketahui"
-        fungsi_map[fungsi] = fungsi_map.get(fungsi, 0) + 1
-    detail = ", ".join(f"{fungsi}:{jumlah}" for fungsi, jumlah in sorted(fungsi_map.items()))
-    return f"{len(rows)} ({detail})"
-
-
-def format_names(rows: list[dict], include_error: bool = False) -> str:
+def format_names(rows: list[dict], include_reason: bool = False, include_error: bool = False) -> str:
     if not rows:
         return "-"
     items = []
     for row in rows:
-        label = f"{row['nama']} [{row.get('fungsi', 'Belum diketahui')}]"
+        label = row["nama"]
+        if include_reason and row.get("alasan_belum"):
+            label += f" | {row['alasan_belum']}"
         if include_error and row.get("error"):
             label += f" ({row['error']})"
         items.append(label)
@@ -191,70 +287,80 @@ def build_markdown(results: list[dict]) -> str:
     bermasalah = [r for r in results if status_label(r) == "bermasalah"]
 
     lines = []
-    lines.append("# Laporan Pengajuan Insentif Non-ASN EMISGTK")
+    lines.append("SUDAH MENGAJUKAN")
     lines.append("")
-    lines.append(f"- Total dicek: {len(results)}")
-    lines.append(f"- Sudah mengajukan: {len(sudah)}")
-    lines.append(f"- Belum mengajukan: {len(belum)}")
-    lines.append(f"- Akun bermasalah: {len(bermasalah)}")
-    lines.append("")
-
-    for title, rows, include_error in [
-        ("Sudah mengajukan", sudah, False),
-        ("Belum mengajukan", belum, False),
-        ("Akun bermasalah", bermasalah, True),
-    ]:
-        lines.append(f"## {title}")
-        buckets = split_by_gender(rows)
-        for jk in ["Laki-laki", "Perempuan", "Belum diketahui"]:
-            subset = buckets[jk]
-            if not subset:
-                continue
-            lines.append(f"### {jk} — {summarize_bucket(subset)}")
-            for i, row in enumerate(subset, start=1):
-                extra = ""
-                if not include_error and row.get("detail_count"):
-                    extra = f" — detail {row['detail_count']}"
-                    if row.get("first_row_summary"):
-                        extra += f" — {row['first_row_summary']}"
-                if include_error and row.get("error"):
-                    extra = f" — {row['error']}"
-                lines.append(f"{i}. {row['nama']} [{row.get('fungsi', 'Belum diketahui')}]{extra}")
-        if not any(buckets.values()):
-            lines.append("- Tidak ada")
+    for jk in ["Laki-laki", "Perempuan", "Belum diketahui"]:
+        subset = split_by_gender(sudah)[jk]
+        if not subset:
+            continue
+        lines.append(jk)
+        lines.append("")
+        for row in subset:
+            lines.append(f"• {row['nama']}")
         lines.append("")
 
-    return "\n".join(lines)
+    lines.append("BELUM MENGAJUKAN")
+    lines.append("")
+    for jk in ["Laki-laki", "Perempuan", "Belum diketahui"]:
+        subset = split_by_gender(belum)[jk]
+        if not subset:
+            continue
+        lines.append(jk)
+        lines.append("")
+        for row in subset:
+            alasan = row.get("alasan_belum") or "alasan belum terdeteksi"
+            lines.append(f"• {row['nama']} | {alasan}")
+        lines.append("")
+
+    if bermasalah:
+        lines.append("AKUN BERMASALAH")
+        lines.append("")
+        for row in bermasalah:
+            lines.append(f"• {row['nama']} | {row.get('error', 'bermasalah')}")
+        lines.append("")
+
+    return "\n".join(lines).strip() + "\n"
 
 
 def build_compact_markdown(results: list[dict]) -> str:
-    buckets = {
-        "sudah": [r for r in results if status_label(r) == "sudah"],
-        "belum": [r for r in results if status_label(r) == "belum"],
-        "bermasalah": [r for r in results if status_label(r) == "bermasalah"],
-    }
-    lines = []
-    lines.append("EMISGTK • Insentif Non-ASN")
-    lines.append(
-        f"Total {len(results)} | Sudah {len(buckets['sudah'])} | Belum {len(buckets['belum'])} | Bermasalah {len(buckets['bermasalah'])}"
-    )
+    sudah = [r for r in results if status_label(r) == "sudah"]
+    belum = [r for r in results if status_label(r) == "belum"]
+    bermasalah = [r for r in results if status_label(r) == "bermasalah"]
 
-    labels = {
-        "sudah": "SUDAH",
-        "belum": "BELUM",
-        "bermasalah": "BERMASALAH",
-    }
-    for key in ["sudah", "belum", "bermasalah"]:
+    lines = []
+    lines.append("SUDAH MENGAJUKAN")
+    lines.append("")
+    sudah_by_gender = split_by_gender(sudah)
+    for jk in ["Laki-laki", "Perempuan", "Belum diketahui"]:
+        subset = sudah_by_gender[jk]
+        if not subset:
+            continue
+        lines.append(jk)
         lines.append("")
-        lines.append(labels[key])
-        by_gender = split_by_gender(buckets[key])
-        for jk in ["Laki-laki", "Perempuan", "Belum diketahui"]:
-            subset = by_gender[jk]
-            if not subset:
-                continue
-            prefix = "L" if jk == "Laki-laki" else "P" if jk == "Perempuan" else "?"
-            lines.append(f"- {prefix}: {format_names(subset, include_error=(key == 'bermasalah'))}")
-    return "\n".join(lines)
+        for row in subset:
+            lines.append(f"• {row['nama']}")
+        lines.append("")
+
+    lines.append("BELUM MENGAJUKAN")
+    lines.append("")
+    belum_by_gender = split_by_gender(belum)
+    for jk in ["Laki-laki", "Perempuan", "Belum diketahui"]:
+        subset = belum_by_gender[jk]
+        if not subset:
+            continue
+        lines.append(jk)
+        lines.append("")
+        for row in subset:
+            lines.append(f"• {row['nama']} | {row.get('alasan_belum') or 'alasan belum terdeteksi'}")
+        lines.append("")
+
+    if bermasalah:
+        lines.append("AKUN BERMASALAH")
+        lines.append("")
+        for row in bermasalah:
+            lines.append(f"• {row['nama']} | {row.get('error', 'bermasalah')}")
+
+    return "\n".join(lines).strip() + "\n"
 
 
 def main():
@@ -293,6 +399,19 @@ def main():
         "status_tokens",
         "first_row_summary",
         "has_create_button",
+        "validation_passed",
+        "validation_total",
+        "validation_ok",
+        "has_npwp",
+        "no_npwp_filled",
+        "has_rekening",
+        "bank_selected",
+        "cabang_rekening_filled",
+        "no_rekening_filled",
+        "nama_rekening_filled",
+        "nama_ibu_filled",
+        "npwp_rekening_ok",
+        "alasan_belum",
     ]
     with LATEST_CSV.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fieldnames)

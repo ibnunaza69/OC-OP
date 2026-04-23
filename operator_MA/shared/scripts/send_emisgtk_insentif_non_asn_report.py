@@ -2,11 +2,13 @@
 import json
 import subprocess
 import sys
+from datetime import datetime, UTC
 from pathlib import Path
 
 WORKSPACE = Path('/home/msppmh/.openclaw/workspace')
 CHECK_SCRIPT = WORKSPACE / 'operator_MA/shared/scripts/check_emisgtk_insentif_non_asn.py'
 LATEST_JSON = WORKSPACE / 'operator_MA/EMISGTK/automation/insentif_non_asn_check_latest.json'
+LATEST_COMPACT_MD = WORKSPACE / 'operator_MA/EMISGTK/automation/insentif_non_asn_check_latest_compact.md'
 STATE_JSON = WORKSPACE / 'operator_MA/EMISGTK/automation/insentif_non_asn_last_sent_state.json'
 TARGET = '6186239554'
 CHANNEL = 'telegram'
@@ -36,68 +38,29 @@ def current_snapshot(rows: list[dict]) -> dict[str, dict]:
     return snapshot
 
 
-def label_status(status: str) -> str:
-    return {
-        'sudah_mengajukan': 'SUDAH',
-        'belum_mengajukan': 'BELUM',
-        'bermasalah': 'BERMASALAH',
-        'tidak_diketahui': 'TIDAK DIKETAHUI',
-    }.get(status, status.upper())
+def counts_summary(rows: list[dict]) -> str:
+    def count_status(status: str) -> int:
+        if status == 'bermasalah':
+            return sum(1 for r in rows if r.get('error'))
+        return sum(1 for r in rows if r.get('page_status') == status and not r.get('error'))
 
+    def count_gender(status: str, gender: str) -> int:
+        if status == 'bermasalah':
+            return sum(1 for r in rows if r.get('error') and (r.get('jenis_kelamin') or 'Belum diketahui') == gender)
+        return sum(1 for r in rows if not r.get('error') and r.get('page_status') == status and (r.get('jenis_kelamin') or 'Belum diketahui') == gender)
 
-def gender_prefix(jk: str) -> str:
-    if jk == 'Laki-laki':
-        return 'L'
-    if jk == 'Perempuan':
-        return 'P'
-    return '?'
+    sudah = count_status('sudah_mengajukan')
+    belum = count_status('belum_mengajukan')
+    bermasalah = count_status('bermasalah')
+    total = len(rows)
 
-
-def row_line(row: dict) -> str:
-    base = f"- {row['nama']} [{gender_prefix(row.get('jenis_kelamin', 'Belum diketahui'))}]"
-    if row.get('status') == 'bermasalah' and row.get('error'):
-        return base + f" → BERMASALAH ({row['error']})"
-    if row.get('status') == 'belum_mengajukan' and row.get('alasan_belum'):
-        return base + f" → BELUM | {row['alasan_belum']}"
-    return base + f" → {label_status(row.get('status', 'tidak_diketahui'))}"
-
-
-def build_message(rows: list[dict], previous: dict[str, dict]):
-    now = current_snapshot(rows)
-    changes = []
-    for username, row in now.items():
-        old = previous.get(username)
-        if old != row:
-            changes.append(row)
-
-    if not previous:
-        intro = 'Laporan awal otomatis EMISGTK • Insentif Non-ASN'
-    elif changes:
-        intro = 'Update perubahan EMISGTK • Insentif Non-ASN'
-    else:
-        return None, now
-
-    counts = {
-        'sudah': sum(1 for r in now.values() if r['status'] == 'sudah_mengajukan'),
-        'belum': sum(1 for r in now.values() if r['status'] == 'belum_mengajukan'),
-        'bermasalah': sum(1 for r in now.values() if r['status'] == 'bermasalah'),
-    }
-
-    lines = [intro, '', f"Total {len(now)} | Sudah {counts['sudah']} | Belum {counts['belum']} | Bermasalah {counts['bermasalah']}"]
-    if changes:
-        lines += ['', f'Perubahan: {len(changes)} akun']
-        by_status = {'sudah_mengajukan': [], 'belum_mengajukan': [], 'bermasalah': []}
-        for row in changes:
-            key = row['status'] if row['status'] in by_status else 'bermasalah'
-            by_status[key].append(row)
-        for key, title in [('sudah_mengajukan', 'MENJADI SUDAH'), ('belum_mengajukan', 'MENJADI BELUM'), ('bermasalah', 'BERMASALAH')]:
-            bucket = by_status[key]
-            if not bucket:
-                continue
-            lines += ['', title]
-            for row in sorted(bucket, key=lambda r: (r.get('jenis_kelamin', ''), r['nama'].lower())):
-                lines.append(row_line(row))
-    return '\n'.join(lines), now
+    lines = [
+        f'Total dicek: {total}',
+        f"Sudah mengajukan: {sudah} (L: {count_gender('sudah_mengajukan', 'Laki-laki')}, P: {count_gender('sudah_mengajukan', 'Perempuan')}, ?: {count_gender('sudah_mengajukan', 'Belum diketahui')})",
+        f"Belum mengajukan: {belum} (L: {count_gender('belum_mengajukan', 'Laki-laki')}, P: {count_gender('belum_mengajukan', 'Perempuan')}, ?: {count_gender('belum_mengajukan', 'Belum diketahui')})",
+        f"Akun bermasalah: {bermasalah} (L: {count_gender('bermasalah', 'Laki-laki')}, P: {count_gender('bermasalah', 'Perempuan')}, ?: {count_gender('bermasalah', 'Belum diketahui')})",
+    ]
+    return '\n'.join(lines)
 
 
 def send_message(msg: str) -> int:
@@ -124,13 +87,23 @@ def main() -> int:
         )
         return send_message(msg)
 
+    if not LATEST_COMPACT_MD.exists() or not LATEST_JSON.exists():
+        return send_message('Laporan otomatis Insentif Non-ASN EMISGTK gagal: file laporan terbaru tidak ditemukan.')
+
     rows = load_json(LATEST_JSON, [])
+    snapshot = current_snapshot(rows)
     previous = load_json(STATE_JSON, {})
-    msg, snapshot = build_message(rows, previous)
-    if msg is None:
-        print('no changes; nothing sent')
-        STATE_JSON.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding='utf-8')
-        return 0
+    now = datetime.now(UTC).strftime('%Y-%m-%d %H:%M UTC')
+
+    if previous == snapshot:
+        msg = (
+            f'Laporan otomatis EMISGTK — {now}\n\n'
+            'Belum ada perubahan/ tambahan yang mengajukan.\n\n'
+            f'{counts_summary(rows)}'
+        )
+    else:
+        body = LATEST_COMPACT_MD.read_text(encoding='utf-8').strip()
+        msg = f'Laporan otomatis EMISGTK — {now}\n\n{body}'
 
     rc = send_message(msg)
     if rc == 0:

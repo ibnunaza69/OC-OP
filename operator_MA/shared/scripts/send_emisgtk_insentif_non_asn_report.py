@@ -4,6 +4,7 @@ import subprocess
 import sys
 from datetime import datetime, UTC
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 WORKSPACE = Path('/home/msppmh/.openclaw/workspace')
 CHECK_SCRIPT = WORKSPACE / 'operator_MA/shared/scripts/check_emisgtk_insentif_non_asn.py'
@@ -93,7 +94,7 @@ def main() -> int:
     rows = load_json(LATEST_JSON, [])
     snapshot = current_snapshot(rows)
     previous = load_json(STATE_JSON, {})
-    now = datetime.now(UTC).strftime('%Y-%m-%d %H:%M UTC')
+    now = datetime.now(ZoneInfo('Asia/Jakarta')).strftime('%Y-%m-%d %H:%M WIB')
 
     if previous == snapshot:
         msg = (

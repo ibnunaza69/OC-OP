@@ -22,6 +22,8 @@ Perempuan
 • AI AISYATUL MARDIYAH
 • FADHILAH ANGGRAINI PANE
 • ROSMALA IBRAHIM
+• RAODATUL JANNAH
+• Putri Nila Amina
 
 BELUM MENGAJUKAN
 
@@ -45,7 +47,6 @@ Laki-laki
 Perempuan
 
 • Siti Fatimah | data NPWP & Rekening belum diisi/ belum lengkap
-• HAFIZHAH RAHMAN | data NPWP & Rekening belum diisi/ belum lengkap
 • ERWINDA SITI ROHIMA | validasi persyaratannya belum memenuhi syarat
 • PUTRI | validasi persyaratannya belum memenuhi syarat
 • YURIKO REINA GUSTIANI | validasi persyaratannya belum memenuhi syarat
@@ -56,10 +57,9 @@ Perempuan
 • TITIH NURMALASARI | validasi persyaratannya belum memenuhi syarat
 • ARDILA | validasi persyaratannya belum memenuhi syarat
 • AULIA IMANI RIYAHANNA | data NPWP & Rekening belum diisi/ belum lengkap
-• RAODATUL JANNAH | data NPWP & Rekening belum diisi/ belum lengkap
-• Putri Nila Amina | data NPWP & Rekening belum diisi/ belum lengkap
 
 AKUN BERMASALAH
 
+• HAFIZHAH RAHMAN | credential_tidak_sesuai
 • YAMILA AZ ZAHRAH | akun_tidak_aktif
 • ATIKAH RAMADANTHI | akun_tidak_aktif

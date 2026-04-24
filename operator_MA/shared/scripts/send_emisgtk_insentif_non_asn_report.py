@@ -7,6 +7,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 WORKSPACE = Path('/home/msppmh/.openclaw/workspace')
+OPENCLAW_BIN = '/home/msppmh/.nvm/versions/node/v22.22.0/bin/openclaw'
 CHECK_SCRIPT = WORKSPACE / 'operator_MA/shared/scripts/check_emisgtk_insentif_non_asn.py'
 LATEST_JSON = WORKSPACE / 'operator_MA/EMISGTK/automation/insentif_non_asn_check_latest.json'
 LATEST_COMPACT_MD = WORKSPACE / 'operator_MA/EMISGTK/automation/insentif_non_asn_check_latest_compact.md'
@@ -66,7 +67,7 @@ def counts_summary(rows: list[dict]) -> str:
 
 def send_message(msg: str) -> int:
     send = run([
-        'openclaw', 'message', 'send',
+        OPENCLAW_BIN, 'message', 'send',
         '--account', ACCOUNT,
         '--channel', CHANNEL,
         '--target', TARGET,

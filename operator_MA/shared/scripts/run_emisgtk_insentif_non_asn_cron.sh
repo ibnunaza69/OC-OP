@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -u
 
+export PATH="/home/msppmh/.nvm/versions/node/v22.22.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 WORKSPACE="/home/msppmh/.openclaw/workspace"
 PY_SCRIPT="$WORKSPACE/operator_MA/shared/scripts/send_emisgtk_insentif_non_asn_report.py"
@@ -18,6 +20,7 @@ start_wib="$(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M:%S WIB')"
   echo "START UTC: $start_utc"
   echo "START WIB: $start_wib"
   echo "CMD: /usr/bin/env python3 $PY_SCRIPT"
+  echo "PATH: $PATH"
 } >> "$RUN_LOG"
 
 /usr/bin/env python3 "$PY_SCRIPT" >> "$RUN_LOG" 2>&1

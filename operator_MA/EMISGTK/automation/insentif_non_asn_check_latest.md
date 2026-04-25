@@ -11,15 +11,23 @@ Laki-laki
 • AHMAD SURYADI
 • Ananda Anggito Yanuardono
 • Muhammad Yusran Hadi
+• Tendi Firmansyah
 • Adi Rohimat Ramadan
+• AHMAD MARUF
+• MUSLIHIN
 
 Perempuan
 
 • ENDAH JUBAEDAH
+• Siti Fatimah
 • Mi'arini
+• HAFIZHAH RAHMAN
+• ERWINDA SITI ROHIMA
 • NURISMAYANTI
 • EVITA SYARI
+• WINDA NALA SARI
 • AI AISYATUL MARDIYAH
+• Meila Eriska Ayu Pangestika
 • FADHILAH ANGGRAINI PANE
 • ROSMALA IBRAHIM
 • RAODATUL JANNAH
@@ -33,33 +41,24 @@ Laki-laki
 • Faris Adilah | validasi persyaratannya belum memenuhi syarat
 • FATHUL BARRY | validasi persyaratannya belum memenuhi syarat
 • AHMAD ABDUL HAKIM | validasi persyaratannya belum memenuhi syarat
-• Furkon | validasi persyaratannya belum memenuhi syarat
+• Furkon | data NPWP & Rekening belum diisi/ belum lengkap
 • RAHADIAN SUWANDI | validasi persyaratannya belum memenuhi syarat
-• Abdul Munir | validasi persyaratannya belum memenuhi syarat
 • Ahmad Ukasa Asqolani | data NPWP & Rekening belum diisi/ belum lengkap
-• Tendi Firmansyah | data NPWP & Rekening belum diisi/ belum lengkap
 • MIQDAD ABDUL MATIN | validasi persyaratannya belum memenuhi syarat
 • RIFA AUFA WIBAWA | validasi persyaratannya belum memenuhi syarat
 • Andono Rizki Satriahadi | validasi persyaratannya belum memenuhi syarat
-• AHMAD MARUF | data NPWP & Rekening belum diisi/ belum lengkap
-• MUSLIHIN | data NPWP & Rekening belum diisi/ belum lengkap
 
 Perempuan
 
-• Siti Fatimah | data NPWP & Rekening belum diisi/ belum lengkap
-• ERWINDA SITI ROHIMA | validasi persyaratannya belum memenuhi syarat
 • PUTRI | validasi persyaratannya belum memenuhi syarat
 • YURIKO REINA GUSTIANI | validasi persyaratannya belum memenuhi syarat
 • NADIA MUFIDA | validasi persyaratannya belum memenuhi syarat
 • CUT EVA NOVITA RESTU | validasi persyaratannya belum memenuhi syarat
-• WINDA NALA SARI | data NPWP & Rekening belum diisi/ belum lengkap
-• Meila Eriska Ayu Pangestika | data NPWP & Rekening belum diisi/ belum lengkap
 • TITIH NURMALASARI | validasi persyaratannya belum memenuhi syarat
 • ARDILA | validasi persyaratannya belum memenuhi syarat
 • AULIA IMANI RIYAHANNA | data NPWP & Rekening belum diisi/ belum lengkap
 
 AKUN BERMASALAH
 
-• HAFIZHAH RAHMAN | credential_tidak_sesuai
 • YAMILA AZ ZAHRAH | akun_tidak_aktif
 • ATIKAH RAMADANTHI | akun_tidak_aktif

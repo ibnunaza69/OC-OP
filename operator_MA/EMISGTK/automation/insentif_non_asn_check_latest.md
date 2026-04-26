@@ -8,9 +8,11 @@ Laki-laki
 • Suswanto
 • IBNU NAJA JUHAEDIN
 • Farih Michael Huda
+• Furkon
 • AHMAD SURYADI
 • Ananda Anggito Yanuardono
 • Muhammad Yusran Hadi
+• Ahmad Ukasa Asqolani
 • Tendi Firmansyah
 • Adi Rohimat Ramadan
 • AHMAD MARUF
@@ -41,9 +43,7 @@ Laki-laki
 • Faris Adilah | validasi persyaratannya belum memenuhi syarat
 • FATHUL BARRY | validasi persyaratannya belum memenuhi syarat
 • AHMAD ABDUL HAKIM | validasi persyaratannya belum memenuhi syarat
-• Furkon | data NPWP & Rekening belum diisi/ belum lengkap
 • RAHADIAN SUWANDI | validasi persyaratannya belum memenuhi syarat
-• Ahmad Ukasa Asqolani | data NPWP & Rekening belum diisi/ belum lengkap
 • MIQDAD ABDUL MATIN | validasi persyaratannya belum memenuhi syarat
 • RIFA AUFA WIBAWA | validasi persyaratannya belum memenuhi syarat
 • Andono Rizki Satriahadi | validasi persyaratannya belum memenuhi syarat
@@ -57,8 +57,3 @@ Perempuan
 • TITIH NURMALASARI | validasi persyaratannya belum memenuhi syarat
 • ARDILA | validasi persyaratannya belum memenuhi syarat
 • AULIA IMANI RIYAHANNA | data NPWP & Rekening belum diisi/ belum lengkap
-
-AKUN BERMASALAH
-
-• YAMILA AZ ZAHRAH | akun_tidak_aktif
-• ATIKAH RAMADANTHI | akun_tidak_aktif
